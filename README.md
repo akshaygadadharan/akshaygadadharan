@@ -12,7 +12,4 @@ Hi there, I'm Akshay 👋<br><br>Welcome to my GitHub profile!<br><br>🚀 About
 ![](https://streak-stats.demolab.com/?user=akshaygadadharan&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=akshaygadadharan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=akshaygadadharan&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

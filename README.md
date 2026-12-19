@@ -1,15 +1,87 @@
-# 💫 About Me:
-Hi there, I'm Akshay 👋<br><br>Welcome to my GitHub profile!<br><br>🚀 About Me<br><br>- 🎓 Computer Science Student<br>- 💻 Passionate about C, C++, Java, Python, and software development<br>- 🔐 Passionate about Cybersecurity and ethical hacking<br>- 🖥️ My most-used programming languages are C, C++, Java, and Python.<br>- 🌱 Currently learning Data Structures, DBMS, Cybersecurity, and Web Development<br>- 🎮 Interested in game development and graphics programming<br>- 🔍 Always exploring new technologies, solving problems, and improving my coding skills<br><br>🛠️ Tech Stack<br><br>- Languages: C, C++, Java, Python, HTML, CSS, SQL<br>- Tools: VS Code, Git, GitHub<br>- Currently Learning: Cybersecurity, Linux, Networking<br>- Operating System: Windows<br><br>📚 Currently Working On<br><br>- 🚀 C & Java programming projects<br>- 🗄️ DBMS practice<br>- 🐍 Python applications<br>- 🛡️ Cybersecurity labs & CTF challenges<br>- 🌍 Open-source contributions<br><br>---<br><br>«"Code. Secure. Learn. Repeat." 🚀🔐»
+<p align="center">
+  <img src="./assets/banner.svg" alt="Akshay G — Computer Engineering Student and Cybersecurity Builder" width="100%" />
+</p>
 
+<p align="center">
+  <a href="https://akshaygadadharan.github.io/portfolio/"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-FF4D00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/akshay-gadadharan"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:akshaygadadharan2@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://instagram.com/___aksheyyy"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/___aksheyyy) 
+---
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=akshaygadadharan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=akshaygadadharan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=akshaygadadharan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### `~/whoami`
 
+I'm **Akshay G**, a Computer Engineering student passionate about **Ethical Hacking**, **SOC Analysis**, **Network Security**, **Python**, and **AI/LLM Security**. I specialize in building **zero-dependency security tools, attack-surface workbenches, and interactive web experiences** in controlled lab environments.
 
+- **Current Focus:** Tier-1 SOC triage automation, indirect prompt-injection defense (`MITRE ATLAS`), TCP/TLS reconnaissance, and practical ML/FinSec systems
+- **Availability:** Open to cybersecurity internships, SOC analyst training, and entry-level security/engineering roles
+- **Motto:** *"Code. Secure. Learn. Repeat."*
+
+---
+
+### Featured Open-Source Projects
+
+| Project | Highlights | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[AI SOC Triage Engine](https://github.com/akshaygadadharan/ai-soc-triage-engine)** | Prompt-injection-hardened Tier-1 alert enrichment for **Wazuh 5.0, Suricata, Sysmon & DFIR-IRIS** (`0/3` bypass, `19/19` tests passing) | `Python 3.10+` `Stdlib` `MITRE ATLAS` | [Repo](https://github.com/akshaygadadharan/ai-soc-triage-engine) |
+| **[PortWatch v5.2](https://github.com/akshaygadadharan/portwatch)** | Dual-engine local TCP recon & attack-surface workbench with 2-stage TLS inspection, SVG blast-radius topology & ROI hardening simulator | `Python asyncio` `Node.js` `SQLite3` | [Live Demo](https://akshaygadadharan.github.io/portwatch/) · [Repo](https://github.com/akshaygadadharan/portwatch) |
+| **[AegisCard v3 — Fraud Detection](https://github.com/akshaygadadharan/credit-card-fraud-detection)** | Real-time fraud workbench with pure-Python L2 Logistic Regression, HMAC-SHA256 tokens, cloned PAN resolver, geo-velocity alerts & 3D card UI | `Python ML` `SQLite3` `Vanilla JS` | [Live Demo](https://akshaygadadharan.github.io/credit-card-fraud-detection/) · [Repo](https://github.com/akshaygadadharan/credit-card-fraud-detection) |
+| **[Smart AI Resume Analyzer](https://github.com/akshaygadadharan/smart-ai-resume-analyzer)** | Multi-format PDF/DOCX ATS auditing, BM25 + 80+ synonym-cluster semantic JD matching across 7 tracks, blind ranking & defense-in-depth controls | `HTML5` `Vanilla JS` `BM25` | [Live Demo](https://akshaygadadharan.github.io/smart-ai-resume-analyzer/) · [Repo](https://github.com/akshaygadadharan/smart-ai-resume-analyzer) |
+| **[ROOST Interactive Showcase](https://github.com/akshaygadadharan/roost)** | Zero-framework bird-inspired product showcase featuring a kinetic hero slider, 13 color-synced palettes, interactive stages & cinema modal | `HTML5` `CSS3` `Vanilla JS` | [Live Demo](https://akshaygadadharan.github.io/roost/) · [Repo](https://github.com/akshaygadadharan/roost) |
+| **[Simple Car Game](https://github.com/akshaygadadharan/simple-car-game)** | Interactive game loop & control mechanics build practicing clean programming fundamentals and Git/GitHub workflows | `Game Dev` `Git/GitHub` | [Repo](https://github.com/akshaygadadharan/simple-car-game) |
+| **[Cybersecurity Portfolio](https://github.com/akshaygadadharan/portfolio)** | Self-contained portfolio with MotionSites interactive slides, 12-col Bento showcase, 4 HUD themes & built-in terminal shell | `HTML5` `CSS3` `Vanilla JS` | [Live Site](https://akshaygadadharan.github.io/portfolio/) · [Repo](https://github.com/akshaygadadharan/portfolio) |
+
+---
+
+### Verified Certifications
+
+- **Certified Ethical Hacker in Cisco Networking** — *Cisco Networking Academy* (Completed 20 Mar 2026)
+- **Certified LLM Security Expert (CLLMSE)** — *Red Team Leaders* (Issued 23 Aug 2026)
+
+---
+
+### Tech Stack & Security Arsenal
+
+**Security & SOC**
+
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-005571?style=for-the-badge&logo=elastic&logoColor=white)
+![Suricata](https://img.shields.io/badge/Suricata-D94E28?style=for-the-badge&logo=shield&logoColor=white)
+![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-FF4D00?style=for-the-badge&logo=hackthebox&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
+
+**Engineering & Languages**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite3-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akshaygadadharan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff4d00&icon_color=38bdf8" alt="Akshay G GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=akshaygadadharan&theme=tokyonight&hide_border=true&background=0d1117&ring=ff4d00&fire=ff6b2b&currStreakLabel=38bdf8" alt="Akshay G Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshaygadadharan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff4d00" alt="Top Languages" />
+</p>
+
+---
+
+### Learning Roadmap
+
+`[ACTIVE]` Networking &bull; Linux &bull; Python &bull; Cybersecurity Fundamentals &bull; SOC &bull; Ethical Hacking &bull; AI/LLM Security  
+`[NEXT]` Cloud Security
